@@ -1,0 +1,11 @@
+dbt_project:
+  outputs:
+    dev:
+      catalog: cata
+      host: dbc-e7abf148-4f08.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/b90ccb104b9501dd
+      schema: default
+      threads: 1
+      token: dapif71ac15289cf0089ce4a2d13f646fc2a
+      type: databricks
+  target: dev

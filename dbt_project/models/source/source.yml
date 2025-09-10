@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: default
+    database: cata  
+    schema: default  
+    tables:
+      - name: dim_customer
+
