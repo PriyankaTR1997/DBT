@@ -4,3 +4,17 @@ models:
   - name: customer
     config:
       materialized: view
+
+  - name: customer
+    columns:
+      - name: customer_sk
+        data_tests:
+          - not_null
+          - unique
+      - name: gender
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['M','F','Other']
+          
+           
